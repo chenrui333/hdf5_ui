@@ -1,0 +1,16 @@
+src/h5tui/plugin.py
+  h_9df9c32c3f321d 22-25
+src/plugins/image/__init__.py
+  h_9df9c32c3f321d 71-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f2b871839d1c707183c29ff650a720000bb04067",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
